@@ -9,7 +9,7 @@
 </head>
 <body>
 <!--#include file="left.shtml"-->
-<!--#include file="right.shtml"-->
+<!--#include file="right-L.shtml"-->
 <h1> Line Di </h1>
 <h1> ЛЬВИЦА ИЗ МАРИУПОЛЯ </h1>
 <p> Действие происходит в параллельной вселенной,
@@ -6782,9 +6782,6 @@
 <p> &nbsp;
 <p> <i>2025</i>
 <p> &nbsp;
-<p><a href="/pochta/APO.shtml"> Line Di. Апо </a> (роман)
-<p><a href="/pochta/zermost.shtml"> Line Di. Зеркальный мост </a> (роман)
-<p><a href="/pochta/hybridus.shtml">Line Di. Homo hybridus </a> (роман)
 <p><a href="/P.shtml"> Проза на сайте temnyjles.ru </a>
 <p> &nbsp; <br>
 <!--#include file="niz.shtml"-->
