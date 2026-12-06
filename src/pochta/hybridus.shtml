@@ -9,7 +9,7 @@
 </head>
 <body>
 <!--#include file="left.shtml"-->
-<!--#include file="right.shtml"-->
+<!--#include file="right-L.shtml"-->
 <h1> Line Di </h1>
 <h1> HOMO HYBRIDUS </h1>
 <p> Действие происходит в альтернативном мире, <br> все имена и события вымышлены, а любые совпадения и сходства - случайны.
@@ -5962,9 +5962,6 @@
 <p id="footnote-1"> - Чешский технический университет <a href="#footnote-ref-1">&#8593;</a>
 <p id="footnote-2"> - Технический университет Мюнхена <a href="#footnote-ref-2">&#8593;</a>
 <p> &nbsp;
-<p><a href="/pochta/APO.shtml"> Line Di. Апо </a> (роман)
-<p><a href="/pochta/zermost.shtml"> Line Di. Зеркальный мост </a> (роман)
-<p><a href="/pochta/Mariupol.shtml"> Line Di. Львица из Мариуполя </a> (роман)
 <p><a href="/P.shtml"> Проза на сайте temnyjles.ru </a>
 <p> &nbsp; <br>
 <!--#include file="niz.shtml"-->

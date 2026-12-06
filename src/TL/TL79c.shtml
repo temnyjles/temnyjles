@@ -6,6 +6,8 @@
 <meta name="keywords" content="стихи">
 <meta name="description" content="Стихи лафанцев.">
 <link rel="stylesheet" href="/temnyjles.css" type="text/css">
+<meta name="keywords" content="стихи">
+<link rel="stylesheet" href="/temnyjles.css" type="text/css">
 </head>
 <body style="font-family: 'Courier New', sans-serif; margin: auto 22.5%">
 <!--#include file="left.shtml"-->

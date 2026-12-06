@@ -833,6 +833,7 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <h3> <a href="dr/Natasha.shtml"> Страница Натальи Шемановой </a> </h3>
 <table>
 <tr><td> <a href="Shemanova/Gaaz.shtml"> Фёдор Петрович Гааз </a> <td> 20.04.2024 <td> 18 КБ
+<tr><td> <a href="Shemanova/Belokrin.shtml"> Сильвия Семеновна Белокриницкая </a> <td> 28.11.2026 <td> 32 КБ
 <tr><td> <a href="Shemanova/detdoma.shtml"> Детские дома и интернаты в Сокольниках </a> <td> 22.04.2024 <td> 33 КБ
 <tr><td> <a href="Shemanova/dom.shtml"> Дом Академии наук СССР </a> <td> 19.03.2025 <td> 66 КБ
 <tr><td> <a href="Shemanova/dvor.shtml"> Наш двор глазами детей </a> <td> 26.12.2024 <td> 22 КБ
@@ -913,7 +914,6 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="dr/Mihajluk.shtml"> Стихи </a> <td> 08.03.2025 <td> 7 КБ
 <tr><td> <a href="dr/Rossia.shtml"> Лирическое повествование о России </a> <td> 08.03.2025 <td> 13 КБ
 <tr><td> <a href="dr/tajny.shtml"> Ясные тайны </a> (поэтические зарисовки) <td> 08.03.2025 <td> 19 КБ
-<tr><td> <a href="dr/schrask.shtml"> Счастливые рассказы </a> <td> 08.03.2019 <td> 7 КБ
 <tr><td> <a href="autors/Mih.shtml"> Косарев </a> (поэма) <td> 06.08.2018 <td> 4 КБ
 </table>
 <h3><a href="dr/Milman.shtml"> Страница Владимира Мильмана </a> </h3>
@@ -950,30 +950,33 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 </table>
 <h3> <a href="dr/arhiv.shtml"> Из архивов Гаров и Миклашевских </a> </h3>
 <table>
-<tr><td> <a href="dr/pra.shtml"> Н.Е.Миклашевская. Прадеды и прабабки </a> <td> 06.08.2026 <td> 144 КБ
-<tr><td> <a href="dr/detstvo.shtml"> Н.Е.Миклашевская. Детство на Остоженке </a> <td> 11.07.2023 <td> 118 КБ
-<tr><td> <a href="dr/Brod.shtml"> Н.Е.Миклашевская. Бродокалмак. </a> <td> 16.10.2021 <td> 164 КБ
-<tr><td> <a href="dr/MGU.shtml"> Н.Е.Миклашевская. Московский университет </a> (1945-50гг.) <td> 10.11.2023 <td> 166 КБ
-<tr><td> <a href="dr/Kondrovo.shtml"> Н.Е.Миклашевская. Кондрово </a> (1947-51гг.) <td> 05.08.2026 <td> 20 КБ
-<tr><td> <a href="dr/Rejd.shtml"> Н.Е.Миклашевская. Тасеевский Рейд </a> (1951-56гг.) <td> 11.07.2023 <td> 60 КБ
-<tr><td> <a href="dr/Lublino.shtml"> Н.Е.Миклашевская. Люблино </a> (ж.д.школа N50, 1950-56гг.) <td> 09.07.2023 <td> 12 КБ
-<tr><td> <a href="dr/nachalo.shtml"> Н.Е. Миклашевская. Начало семейной жизни </a> <td> 23.01.2024 <td> 25 КБ
-<tr><td> <a href="dr/MAI.shtml"> Н.Е.Миклашевская Московский авиационный институт </a> (1960-80гг.) <td> 18.12.2021 <td> 21 КБ
-<tr><td> <a href="dr/Rubinsht.shtml"> Н.Е.Миклашевская. Ефим Ильич Рубинштейн </a> <td> 09.07.2023 <td> 130 КБ
 <tr><td> <a href="dr/Pechora.shtml"> Е.И.Рубинштейн. Дневник участника Печорско-Обской экспедиции 1913 г. </a> <td> 06.08.2026 <td> 80 КБ
 <tr><td> <a href="dr/Vokrsvet.shtml"> Вадим Шкода. Чёрное ожерелье Печоры </a> (фрагмент) <td> 06.08.2026 <td> 4 КБ
-<tr><td> <a href="dr/Abram.shtml"> Н.Е. Миклашевская. Абрам Ефимович Рубинштейн </a> <td> 09.07.2023 <td> 20 КБ
-<tr><td> <a href="dr/Tamm.shtml"> Н.Е.Миклашевская. Дядя Гора </a> (воспоминания о И.Е.Тамме) <td> 10.11.2021 <td> 20 КБ
-<tr><td> <a href="dr/Smushkov.shtml"> Н.Е.Миклашевская. Воспоминания о Вадиме Васильевиче, Анне Абрамовне и Игоре Вадимовиче Смушковых </a> <td> 06.08.2026 <td> 65 КБ
-<tr><td> <a href="dr/TVS.shtml"> Н.Е. Миклашевская. Татьяна Вадимовна Смушкова </a> <td> 06.08.2026 <td> 61 КБ
-<tr><td> <a href="dr/OlgVla.shtml"> Н.Е.Миклашевская. Ольга Владимировна Егорьева-Сваричовская </a> <td> 05.08.2026 <td> 56 КБ
+<tr><td> <a href="dr/avtobio.shtml"> Р.И. Миклашевский. Автобиография </a> <td> 30.07.2023 <td> 18 КБ
+<tr><td> <a href="dr/woj41.shtml"> Р.И.Миклашевский. Как это было </a> (воспоминания об июне 1941г. в Вильнюсе) <td> 15.03.2021 <td> 33 КБ
 <tr><td> <a href="dr/Svar1.shtml"> Дневник О.В. Егорьевой-Сваричовской </a> (1. Гимназические годы) <td> 06.08.2026 <td> 290 КБ
 <tr><td> <a href="dr/Svar2.shtml"> Дневник О.В. Егорьевой-Сваричовской </a> (2. Черногория) <td> 13.05.2023 <td> 64 КБ
 <tr><td> <a href="dr/Svar3.shtml"> Дневник О.В. Егорьевой-Сваричовской </a> (3. I Мировая война) <td> 06.08.2026 <td> 140 КБ
 <tr><td> <a href="dr/Svar4.shtml"> Дневник О.В. Егорьевой-Сваричовской </a> (4. 20-е и 30-е годы) <td> 06.08.2026 <td> 295 КБ
 <tr><td> <a href="dr/RIM.shtml"> Р.И. Миклашевский. Предистория </a> или сведения, полученные от родителей и других родственников о времени, предшествующем моему появлению на свет <td> 05.02.2024 <td> 53 КБ
-<tr><td> <a href="dr/avtobio.shtml"> Р.И. Миклашевский. Автобиография </a> <td> 30.07.2023 <td> 18 КБ
-<tr><td> <a href="dr/woj41.shtml"> Р.И.Миклашевский. Как это было </a> (воспоминания об июне 1941г. в Вильнюсе) <td> 15.03.2021 <td> 33 КБ
+</table>
+<h4> <a href="dr/vospom.shtml"> Воспоминания Н.Е. Миклашевской </a> </h4>
+<table>
+<tr><td> <a href="dr/pra.shtml"> Прадеды и прабабки </a> <td> 06.08.2026 <td> 144 КБ
+<tr><td> <a href="dr/detstvo.shtml"> Детство на Остоженке </a> (1927-37гг.) <td> 11.07.2023 <td> 118 КБ
+<tr><td> <a href="dr/Brod.shtml"> Бродокалмак </a> (1937-45гг.) <td> 16.10.2021 <td> 164 КБ
+<tr><td> <a href="dr/MGU.shtml"> Московский университет </a> (1945-50гг.) <td> 10.11.2023 <td> 166 КБ
+<tr><td> <a href="dr/Kondrovo.shtml"> Кондрово </a> (1947-51гг.) <td> 05.08.2026 <td> 20 КБ
+<tr><td> <a href="dr/Rejd.shtml"> Тасеевский Рейд </a> (1951-56гг.) <td> 11.07.2023 <td> 60 КБ
+<tr><td> <a href="dr/Lublino.shtml"> Люблино </a> (ж.д.школа N50, 1950-56гг.) <td> 09.07.2023 <td> 12 КБ
+<tr><td> <a href="dr/nachalo.shtml"> Начало семейной жизни </a> <td> 23.01.2024 <td> 25 КБ
+<tr><td> <a href="dr/MAI.shtml"> Московский авиационный институт </a> (1960-80гг.) <td> 18.12.2021 <td> 21 КБ
+<tr><td> <a href="dr/Rubinsht.shtml"> Ефим Ильич Рубинштейн </a> (1892-1969) <td> 09.07.2023 <td> 130 КБ
+<tr><td> <a href="dr/Abram.shtml"> Абрам Ефимович Рубинштейн </a> (1919-2011) <td> 09.07.2023 <td> 20 КБ
+<tr><td> <a href="dr/Tamm.shtml"> Дядя Гора </a> (воспоминания о И.Е.Тамме) <td> 10.11.2021 <td> 20 КБ
+<tr><td> <a href="dr/Smushkov.shtml"> Н.Е.Миклашевская. Воспоминания о Вадиме Васильевиче, Анне Абрамовне и Игоре Вадимовиче Смушковых </a> <td> 06.08.2026 <td> 65 КБ
+<tr><td> <a href="dr/TVS.shtml"> Татьяна Вадимовна Смушкова </a> (1921-1957) <td> 06.08.2026 <td> 61 КБ
+<tr><td> <a href="dr/OlgVla.shtml"> Ольга Владимировна Егорьева-Сваричовская </a> (1892-1986) <td> 05.08.2026 <td> 56 КБ
 </table>
 <h4> <a href="dr/Gary.shtml"> Из архива П.П. Гара </a> </h4>
 <table>
@@ -1005,6 +1008,7 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 </table>
 <h3> * * * </h3>
 <table>
+<tr><td> <a href="dr/marina.shtml"> Марина Евграфова. Армагеддон </a> <td> 28.11.2026 <td> 15 КБ
 <tr><td> <a href="dr/Katya.shtml"> Рисунки Екатерины Миклашевской </a> <td> 26.08.2026 <td> 6 КБ
 <tr><td> <a href="dr/Anna.shtml"> Стихи Анны Кулинченко </a> <td> 09.01.2019 <td> 49 КБ
 <tr><td> <a href="dr/Platonen.shtml"> Стихи Владимира Платоненко </a> <td> 27.04.2020 <td> 125 КБ
@@ -1029,7 +1033,7 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <table>
 <tr><td> <a href="pochta/Musina.shtml"> Аделия Мусина. Лес и человек. </a> <td> 10.08.2018 <td> 5 КБ
 <tr><td> <a href="pochta/Asanova.shtml"> Мая Асанова. Стихи </a> <td> 10.08.2018 <td> 9 КБ
-<tr><td> <a href="pochta/Krishtul.shtml"> Илья Криштул. Стихи </a> <td> 08.08.2026 <td> 6 КБ
+<tr><td> <a href="pochta/Krishtul.shtml"> Илья Криштул. Стихи </a> <td> 28.11.2026 <td> 9 КБ
 <tr><td> <a href="pochta/Moverman.shtml"> Георгий Моверман. Стихи </a> <td> 10.08.2018 <td> 13 КБ
 <tr><td> <a href="pochta/NK.shtml"> Наталия Кравченко. Стихи </a> <td> 08.05.2020 <td> 39 КБ
 <tr><td> <a href="pochta/Olshevs.shtml"> Юлия Ольшевская. Стихи </a> <td> 04.09.2018 <td> 8 КБ
@@ -1053,10 +1057,6 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="pochta/Dik.shtml"> Николай Дик. Стихи </a> <td> 29.03.2022 <td> 4 КБ
 <tr><td> <a href="pochta/Tupicina.shtml"> Мария Макашенец. Стихи </a> <td> 01.02.2020 <td> 1 КБ
 <tr><td> <a href="pochta/Buratino.shtml"> Чиполетта Родари. Золотой ключик </a> <td> 10.08.2018 <td> 1 КБ
-<tr><td> <a href="pochta/APO.shtml"> Line Di. Апо </a> (роман) <td> 16.08.2026 <td> 1195 КБ
-<tr><td> <a href="pochta/zermost.shtml"> Line Di. Зеркальный мост </a> (роман) <td> 16.08.2026 <td> 1214 КБ
-<tr><td> <a href="pochta/Mariupol.shtml"> Line Di. Львица из Мариуполя </a> (роман) <td> 16.08.2026 <td> 963 КБ
-<tr><td> <a href="pochta/hybridus.shtml"> Line Di. Homo Hybridus </a> <td> 08.09.2026 <td> 899 КБ
 <tr><td> <a href="pochta/babochka.shtml"> Игорь Тарасенко. Бабочка и Будда </a> (рассказ) <td> 10.08.2018 <td> 6 КБ
 <tr><td> <a href="pochta/sumas.shtml"> Николай Загной. "Сумасшедшая" </a> (рассказ) <td> 10.08.2018 <td> 89 КБ
 </table>
@@ -1076,6 +1076,14 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="pochta/Belanc.shtml"> Стихи Анны Беланцевой </a> <td> 10.08.2018 <td> 11 КБ
 <tr><td> <a href="pochta/poiski.shtml"> Евгения Галямова. Поиски </a> (повесть) <td> 08.08.2026 <td> 310 КБ
 <tr><td> <a href="pochta/Galamova.shtml"> Евгения Галямова. Здесь оставаться нельзя </a> (рассказ) <td> 08.08.2026 <td> 78 КБ
+</table>
+<h3> <a href="pochta/LineDi.shtml"> Проза Line Di </a> </h3>
+<table>
+<tr><td> <a href="pochta/angely.shtml"> Ангелы - тоже люди </a> <td> 28.11.2026 <td> 316 КБ
+<tr><td> <a href="pochta/APO.shtml"> Line Di. Апо </a> (роман) <td> 16.08.2026 <td> 1195 КБ
+<tr><td> <a href="pochta/zermost.shtml"> Line Di. Зеркальный мост </a> (роман) <td> 16.08.2026 <td> 1214 КБ
+<tr><td> <a href="pochta/Mariupol.shtml"> Line Di. Львица из Мариуполя </a> (роман) <td> 16.08.2026 <td> 963 КБ
+<tr><td> <a href="pochta/hybridus.shtml"> Line Di. Homo Hybridus </a> <td> 08.09.2026 <td> 899 КБ
 </table>
 <h3> <a href="pochta/Spirtus0.shtml"> Страница Владимира Спиртуса </a> </h3>
 <table>
@@ -1405,10 +1413,12 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="LK/son.shtml"> Станислав Чугай. Сон </a> <td> 01.05.2025 <td> 10 КБ
 <tr><td> <a href="LK/starpark.shtml"> Станислав Чугай. Старый парк </a> (Воспоминания о пребывании в больнице) <td> 01.05.2025 <td> 30 КБ
 <tr><td> <a href="LK/Polakova.shtml"> Татьяна Полякова. Человеческий фактор (Лужковская больница) </a> <td> 24.07.2026 <td> 11 КБ
+<tr><td> <a href="LK/zametki.shtml"> Татьяна Полякова. В наше время </a> <td> 28.11.2026 <td> 11 КБ
 <tr><td> <a href="LK/Polakowa.shtml"> Татьяна Полякова. Наше военное детство </a> <td> 24.07.2026 <td> 29 КБ
 <tr><td> <a href="LK/Danilin.shtml"> Николай Данилин. К старцу... </a> <td> 25.07.2026 <td> 13 КБ
 <tr><td> <a href="LK/Danilin1.shtml"> Николай Данилин. "Святой" </a> <td> 07.08.2026 <td> 45 КБ
 <tr><td> <a href="LK/Danilin2.shtml"> Николай Данилин. Сокровенное желание </a> <td> 25.07.2026 <td> 11 КБ
+<tr><td> <a href="LK/Danilin3.shtml"> Николай Данилин. Трудные решения </a> <td> 28.11.2026 <td> 13 КБ
 <tr><td> <a href="LK/Suhanova.shtml"> Татьяна Третьякова-Суханова. Баба Феня </a> <td> 08.08.2026 <td> 10 КБ
 <tr><td> <a href="LK/Sytnik2.shtml"> Вера Сытник. Тёмушка </a> <td> 25.07.2026 <td> 15 КБ
 <tr><td> <a href="LK/Sytnik3.shtml"> Вера Сытник. Разговор </a> <td> 25.07.2026 <td> 14 КБ
@@ -1517,7 +1527,7 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="Trofimov/Trofimov.shtml"> Стихи </a> опубликованные в "ЛК" <td> 16.06.2022 <td> 56 КБ
 <tr><td> <a href="Trofimov/voshod.shtml"> От восхода до заката </a> (сборник стихов, прозы и воспоминаний) <td> 08.10.2018 <td> 126 КБ
 <tr><td> <a href="Trofimov/OO.shtml"> Остановиться, оглянуться... </a> (стихи 2002-2010 годов) <td> 08.10.2018 <td> 41 КБ
-<tr><td> <a href="Trofimov/Trofimow.shtml"> Письмо в редакцию "ЛК" </a> <td> 08.10.2018 <td> 4 КБ
+<tr><td> <a href="Trofimov/Trofimow.shtml"> Письмо в редакцию "ЛК" </a> (Обзор N32-33) <td> 08.10.2018 <td> 4 КБ
 <tr><td> <a href="Trofimov/about.shtml"> читательская конференция </a> памяти Г.Е.Трофимова <td> 08.10.2018 <td> 22 КБ
 </table>
 <h3> <a href="LK/Lev.shtml"> Страница Льва Кропоткина </a> </h3>
@@ -1689,6 +1699,7 @@ td:nth-child(3) {width: 6em; white-space: nowrap; text-align: right}
 <tr><td> <a href="Bzhiskaja/stihi.shtml"> Стихи опубликованные в "Литературном Кисловодске" </a> <td> 21.04.2023 <td> 84 КБ
 <tr><td> <a href="Bzhiskaja/molodost.shtml"> Молодость моя </a> <td> 21.04.2023 <td> 10 КБ
 <tr><td> <a href="Bzhiskaja/vracha.shtml"> Так сложилось... </a> (записки врача) <td> 16.03.2024 <td> 14 КБ
+<tr><td> <a href="Bzhiskaja/ordinat.shtml"> Ординатура </a> <td> 28.11.2026 <td> 10 КБ
 <tr><td> <a href="Bzhiskaja/stoboj.shtml"> Из книги "С тобой... и без тебя..." </a> <td> 21.04.2023 <td> 8 КБ
 <tr><td> <a href="Bzhiskaja/3vechera.shtml"> Три вечера </a> <td> 21.04.2023 <td> 10 КБ
 <tr><td> <a href="Bzhiskaja/spoknoch.shtml"> Спокойной ночи, Ася </a> <td> 21.04.2023 <td> 5 КБ
