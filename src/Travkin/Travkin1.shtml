@@ -37,6 +37,12 @@
 <br>
 <a href="parad.jpg"> <img src="parad0.jpg" title="Парад победы"> </a> <br>
 <a href="cvety.jpg"> <img src="cvety0.jpg" title="Композиция с цветами"> </a> <br>
+<br>
+<table cellspacing="0.5em">
+<tr><td> <a href="Lavra.jpg"> <img src="Lavra0.jpg"> </a>
+<td> <a href="Lavra.jpg"> Киево-Печерская лавра </a>
+</table>
+<br>
 <a href="Travk.jpg"> <img src="Travk0.jpg" alt="Алексей Травкин"> </a>
 <p> &nbsp; <br>
 <!--#include file="niz.shtml"-->

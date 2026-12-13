@@ -1,3 +1,6 @@
+<p><a href="/index.shtml"> Главная страница </a> сайта
+<p><a href="/K.shtml"> Краеведение на сайте "Темного леса" </a> сайта
+<p> &nbsp;
 <!--#config timefmt="%e %b %Y"-->
 <p> <small> Последнее изменение страницы <!--#echo var="LAST_MODIFIED"--> </small>
 <p> &nbsp;
